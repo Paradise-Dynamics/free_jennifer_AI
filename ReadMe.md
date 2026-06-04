@@ -1,4 +1,8 @@
 Jennifer (Free Edition)
+Jennifer provides the core logic for a lightweight, powerful AI assistant, that lives directly in your terminal. Built for developers and entusiasts, who prioritize efficiency and data sovereignty. Jennifer allows you to harness intelligent automation without sacrificing the security of your local enviroment.
+
+I created Jennifer for my off road RV tailer / SEMI rig project. If you use normal AI assistents, everytime you close them, they loose their memory, not Jennifer. 
+
 This is the core logic for the Jennifer AI assistant.
 Prerequisites
 This project requires Python 3.x.
